@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_qa.html
+
+Sitemap: https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/sitemap.xml

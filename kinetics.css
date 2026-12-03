@@ -1,0 +1,52 @@
+/* Four distinct operations. No hover dependency; visibility owns the clock. */
+.apparatus {--kinetic-play:paused;--art-paper:var(--bg,#f3f3ef);stroke-width:2.1}
+.apparatus .art-back {opacity:1}
+.apparatus .art-solid {fill:currentColor;stroke:none}
+.apparatus .art-surface {fill:var(--art-paper);stroke:currentColor;stroke-width:2.1}
+.apparatus .art-tint {fill:currentColor;fill-opacity:.17;stroke:none}
+.apparatus .art-rule {stroke-width:2;fill:none}
+.apparatus .art-muted {opacity:.34;stroke-width:1.4;fill:none}
+.apparatus .art-accent {fill:#d2ff3e;stroke:#111;stroke-width:1.7}
+.apparatus .art-pointer-cut {fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:square}
+.apparatus .art-route {fill:none;stroke:#d2ff3e;stroke-width:6;stroke-linecap:square;stroke-dasharray:22 78}
+.apparatus .art-route-track {stroke-width:3.5}
+.apparatus .art-ack {fill:none;stroke:currentColor;stroke-width:2.4;opacity:0}
+.apparatus :is(.art-middle,.art-front,.art-route,.art-ack) {transform-box:view-box;transform-origin:180px 160px;animation-play-state:var(--kinetic-play)!important}
+.apparatus.apparatus--0 .art-middle {animation:k-interface-place 6.4s cubic-bezier(.4,0,.2,1) infinite paused!important}
+.apparatus.apparatus--0 .art-front {animation:k-interface-cursor 6.4s cubic-bezier(.4,0,.2,1) infinite paused!important}
+.apparatus.apparatus--0 .art-ack {animation:k-interface-ack 6.4s ease infinite paused!important}
+.apparatus.apparatus--1 .art-middle {animation:k-stack-middle 7.2s cubic-bezier(.45,0,.55,1) infinite paused!important}
+.apparatus.apparatus--1 .art-front {animation:k-stack-front 7.2s cubic-bezier(.45,0,.55,1) infinite paused!important}
+.apparatus.apparatus--2 .art-middle {animation:none!important}
+.apparatus.apparatus--2 .art-front {animation:k-operation-gate 5.4s ease-in-out infinite paused!important}
+.apparatus.apparatus--2 .art-route {animation:k-operation-route 5.4s linear infinite paused!important}
+.apparatus.apparatus--3 .art-middle {animation:none!important}
+.apparatus.apparatus--3 .art-front {animation:k-release-stations 8s cubic-bezier(.65,0,.35,1) infinite paused!important}
+.apparatus.apparatus--3 .art-timeline-rail {animation:k-release-rail 8s linear infinite paused!important;stroke-dasharray:100 100}
+/* The play-state declaration follows shorthands, including legacy menu rules. */
+.apparatus.apparatus--0 :is(.art-middle,.art-front,.art-ack),
+.apparatus.apparatus--1 :is(.art-middle,.art-front),
+.apparatus.apparatus--2 :is(.art-front,.art-route),
+.apparatus.apparatus--3 :is(.art-front,.art-timeline-rail) {animation-play-state:var(--kinetic-play)!important}
+[data-motion-scene].is-motion-active .apparatus {--kinetic-play:running}
+.hero-instrument.is-motion-active .hero-panel .apparatus {--kinetic-play:paused}
+.hero-instrument.is-motion-active .hero-panel[aria-pressed=true] .apparatus {--kinetic-play:running}
+.menu-apparatus {--art-paper:#101010}
+.menu-apparatus .apparatus {--art-paper:#101010;--kinetic-play:paused}
+.menu-preview[data-menu-choice="0"] .menu-apparatus.is-motion-active [data-menu-art="0"] .apparatus,
+.menu-preview[data-menu-choice="1"] .menu-apparatus.is-motion-active [data-menu-art="1"] .apparatus,
+.menu-preview[data-menu-choice="2"] .menu-apparatus.is-motion-active [data-menu-art="2"] .apparatus,
+.menu-preview[data-menu-choice="3"] .menu-apparatus.is-motion-active [data-menu-art="3"] .apparatus {--kinetic-play:running}
+.menu-preview .menu-apparatus .menu-art-layer .apparatus :is(.art-middle,.art-front,.art-route,.art-ack) {animation-play-state:var(--kinetic-play)!important}
+@keyframes k-interface-place {0%,15%,100%{transform:translate(0,0)}35%,57%{transform:translate(-23px,-20px)}76%{transform:translate(4px,2px)}}
+@keyframes k-interface-cursor {0%,100%{transform:translate(18px,12px)}25%,47%{transform:translate(-22px,-18px)}50%{transform:translate(-18px,-14px) scale(.96)}56%,68%{transform:translate(-22px,-18px)}84%{transform:translate(6px,7px)}}
+@keyframes k-interface-ack {0%,44%,63%,100%{opacity:0}49%,54%{opacity:1}}
+@keyframes k-stack-middle {0%,18%,100%{transform:translateY(0)}45%,68%{transform:translateY(26px)}85%{transform:translateY(-5px)}}
+@keyframes k-stack-front {0%,18%,100%{transform:translateY(0)}45%,68%{transform:translateY(52px)}85%{transform:translateY(-9px)}}
+@keyframes k-operation-gate {0%,33%,67%,100%{transform:scale(1)}42%,55%{transform:scale(1.075)}}
+@keyframes k-operation-route {0%{stroke-dashoffset:122;opacity:.25}10%,84%{opacity:1}100%{stroke-dashoffset:-100;opacity:.25}}
+@keyframes k-release-stations {0%,13%,100%{transform:translate(0,0)}24%,37%{transform:translate(36px,60px)}48%,61%{transform:translate(69px,120px)}72%,88%{transform:translate(112px,180px)}94%{transform:translate(112px,180px);opacity:0}99%{transform:translate(0,0);opacity:0}}
+@keyframes k-release-rail {0%,13%{stroke-dashoffset:100}24%,37%{stroke-dashoffset:67}48%,61%{stroke-dashoffset:34}72%,88%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:100}}
+.reduced-motion .apparatus :is(.art-middle,.art-front,.art-route,.art-ack),
+.motion-paused .apparatus :is(.art-middle,.art-front,.art-route,.art-ack) {animation:none!important}
+@media(prefers-reduced-motion:reduce){.apparatus :is(.art-middle,.art-front,.art-route,.art-ack){animation:none!important}}

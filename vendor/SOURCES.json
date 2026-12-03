@@ -1,0 +1,20 @@
+[
+  {
+    "file": "gsap.min.js",
+    "source": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+    "bytes": 72435,
+    "sha256": "96c01b81f44a3290e2b4532f55e2c9534b2adc43273a19f3756b2cb41f0fd0b6"
+  },
+  {
+    "file": "ScrollTrigger.min.js",
+    "source": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+    "bytes": 44157,
+    "sha256": "308219390e5e3b84cda0c481e70caa9820883ae10bda44e6e9a149a81aac4b3f"
+  },
+  {
+    "file": "GSAP-LICENSE.txt",
+    "source": "https://gsap.com/community/standard-license/",
+    "bytes": 4593,
+    "sha256": "2a0d6eb05d4c3497a0dc5978f5e132954505a7129c68de17371ad286cefdbf61"
+  }
+]

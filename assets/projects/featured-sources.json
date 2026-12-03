@@ -1,0 +1,29 @@
+{
+  "purpose": "Four featured-only authored project windows; catalogue covers remain typographic.",
+  "assets": [
+    {
+      "project": "Baburism",
+      "asset": "/assets/projects/baburism-art.webp",
+      "source": "https://baburism-art-space.majorquail512.chatgpt.site/art/samarkand-darboza.jpg",
+      "treatment": "Full uncropped painting in a separately composed gallery layout. Artist and project identity come from the user's project; no invented painting title or outcomes."
+    },
+    {
+      "project": "Darcha",
+      "asset": "/assets/projects/darcha-photo.webp",
+      "source": "https://darcha-inner-courtyard.majorquail512.chatgpt.site/assets/courtyard-md.webp?v=10",
+      "treatment": "Original portrait photograph framed in an architectural window with separate typography and responsive composition; no screenshot text is cropped."
+    },
+    {
+      "project": "BUTTON",
+      "source": "https://samandarmansurkhodjaev2713.github.io/button-agency/en/",
+      "reference": "/assets/projects/button.webp",
+      "treatment": "CSS reconstruction of the original site's red physical button, verified from the supplied project's local viewport capture. Original hero copy and identity are retained. Screenshot itself is not rendered."
+    },
+    {
+      "project": "STONES",
+      "asset": "/assets/projects/stones-scene.webp",
+      "source": "https://samandarmansurkhodjaev2713.github.io/stones/assets/base-vr-xHgYt.webp",
+      "treatment": "Full contained geological object with subtle native-palette lighting and compositor transforms. Headline verified from the supplied project's viewport capture."
+    }
+  ]
+}

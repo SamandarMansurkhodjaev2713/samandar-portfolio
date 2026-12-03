@@ -1,0 +1,133 @@
+[
+  {
+    "name": "button-detail",
+    "source_url": "https://samandarmansurkhodjaev2713.github.io/button-agency/assets/tenge-installation-01.webp",
+    "path": "samandar-portfolio/dist/assets/projects/button-detail.webp",
+    "dimensions": [
+      415,
+      324
+    ],
+    "bytes": 14080,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "stones-scene",
+    "source_url": "https://samandarmansurkhodjaev2713.github.io/stones/assets/base-vr-xHgYt.webp",
+    "path": "samandar-portfolio/dist/assets/projects/stones-scene.webp",
+    "dimensions": [
+      2000,
+      1125
+    ],
+    "bytes": 102994,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "darcha-photo",
+    "source_url": "https://darcha-inner-courtyard.majorquail512.chatgpt.site/assets/courtyard-md.webp?v=10",
+    "path": "samandar-portfolio/dist/assets/projects/darcha-photo.webp",
+    "dimensions": [
+      1280,
+      1920
+    ],
+    "bytes": 582836,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "baburism-art",
+    "source_url": "https://baburism-art-space.majorquail512.chatgpt.site/art/samarkand-darboza.jpg",
+    "path": "samandar-portfolio/dist/assets/projects/baburism-art.webp",
+    "dimensions": [
+      1280,
+      648
+    ],
+    "bytes": 66302,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "klawis-og",
+    "source_url": "https://klawis.uz/opengraph-image?c3212e05f53c81fb",
+    "path": "samandar-portfolio/dist/assets/projects/klawis-og.webp",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 8992,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "echelon",
+    "source_url": "https://samandarmansurkhodjaev2713.github.io/echelon-site-main/og/og-ru.png",
+    "path": "samandar-portfolio/dist/assets/projects/echelon.webp",
+    "dimensions": [
+      2400,
+      1260
+    ],
+    "bytes": 47096,
+    "type": "original site image, not screenshot"
+  },
+  {
+    "name": "button",
+    "source_url": "https://samandarmansurkhodjaev2713.github.io/button-agency/en/",
+    "path": "samandar-portfolio/dist/assets/projects/button.webp",
+    "dimensions": [
+      1348,
+      926
+    ],
+    "bytes": 74428,
+    "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
+    "original_capture": "samandar-portfolio/dist/assets/projects/button-source-20261030.jpg",
+    "captured_date": "2026-10-30"
+  },
+  {
+    "name": "darcha",
+    "source_url": "https://darcha-inner-courtyard.majorquail512.chatgpt.site/",
+    "path": "samandar-portfolio/dist/assets/projects/darcha.webp",
+    "dimensions": [
+      1348,
+      926
+    ],
+    "bytes": 196336,
+    "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
+    "original_capture": "samandar-portfolio/dist/assets/projects/darcha-shot-20261030.jpg",
+    "captured_date": "2026-10-30"
+  },
+  {
+    "name": "baburism",
+    "source_url": "https://baburism-art-space.majorquail512.chatgpt.site/ru",
+    "path": "samandar-portfolio/dist/assets/projects/baburism.webp",
+    "dimensions": [
+      1348,
+      926
+    ],
+    "bytes": 135360,
+    "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
+    "original_capture": "samandar-portfolio/dist/assets/projects/baburism-source-20261030.jpg",
+    "captured_date": "2026-10-30"
+  },
+  {
+    "name": "stones",
+    "source_url": "https://samandarmansurkhodjaev2713.github.io/stones/",
+    "path": "samandar-portfolio/dist/assets/projects/stones.webp",
+    "dimensions": [
+      1348,
+      926
+    ],
+    "bytes": 75026,
+    "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
+    "original_capture": "samandar-portfolio/dist/assets/projects/stones-source-20261030.jpg",
+    "captured_date": "2026-10-30"
+  },
+  {
+    "name": "klawis",
+    "source_url": "https://klawis.uz/",
+    "path": "samandar-portfolio/dist/assets/projects/klawis.webp",
+    "dimensions": [
+      1348,
+      926
+    ],
+    "bytes": 59868,
+    "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
+    "original_capture": "samandar-portfolio/dist/assets/projects/klawis-hero-20261030.jpg",
+    "captured_date": "2026-10-30"
+  }
+]
