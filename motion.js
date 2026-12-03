@@ -504,6 +504,45 @@ export function initMotion() {
       return;
     }
     if (reduced || !tr.ctx || tr.busy) { action(); return; }
+    if (kind === 'close' && from?.src) {
+      tr.busy = true;
+      const img = await loadImage(from.src);
+      if (img) {
+        // Leaving a case: tiles close in over it carrying its picture, then the picture folds back
+        // into the frame or card it came from; with no such tile in view it lifts off from the centre.
+        const full = { rect: { left: 0, top: 0, width: innerWidth, height: innerHeight } };
+        sound.blip('whoosh');
+        tr.seam = cssColor('--bg');
+        tr.colors = ['--tile-arm', '--tile-point', '--tile-octagon', '--tile-square'].map(cssColor);
+        tr.el.style.setProperty('--transition-ink', '#f4ecdb');
+        tr.label.textContent = label || '';
+        tr.el.dataset.kind = 'case';
+        tr.el.hidden = false;
+        sizeTransition();
+        smooth.active = false;
+        await animate(680, p => drawCase(1 - p, false, img, full));
+        tr.el.classList.add('is-covered');
+        try { action(); } finally {
+          await frames(3);
+          const r = from.target?.();
+          const into = r && r.width > 8 && r.height > 8 && r.bottom > 0 && r.top < innerHeight ? { rect: { left: r.left, top: r.top, width: r.width, height: r.height } } : null;
+          await animate(220, () => {});
+          tr.el.classList.remove('is-covered');
+          if (into) {
+            await animate(920, p => drawCase(1 - p, true, img, into));
+            await animate(180, p => { tr.el.style.opacity = String(1 - p); });
+          } else {
+            await animate(900, p => drawCase(p, false, img, full));
+          }
+          tr.el.hidden = true;
+          tr.el.style.opacity = '';
+          tr.busy = false;
+        }
+        return;
+      }
+      tr.busy = false;
+      kind = 'page';
+    }
     if (kind === 'case' && from?.src) {
       tr.busy = true;
       const img = await loadImage(from.src);

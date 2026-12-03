@@ -28,7 +28,7 @@ let motion, overlay = null, restoreFocus = null, renderPath = '';
 let category = 'all', search = '', limit = 12, contactMode = 'project', expertise = 0;
 let catalogView = stored('samandar.catalogView') === 'list' ? 'list' : 'gallery';
 let catalogPage=0,activeDelivery=0,deliveryRevision=0,activeApproach=0,activeExperience=-1,previewSlug=null;
-let catalogBookmark = null, historySaveTimer, navigationRevision = 0;
+let catalogBookmark = null, wallReturn = null, historySaveTimer, navigationRevision = 0;
 let toastTimer, overlayCloseTimer;
 const t = key => ui6[lang][key] ?? editorial[lang][key] ?? v2copy[lang][key] ?? copy[lang][key] ?? copy.en[key] ?? key;
 const loc = value => typeof value === 'object' ? value?.[lang] ?? value?.en ?? '' : value;
@@ -351,9 +351,22 @@ function caseOrigin(route,target){
   const source=stage?stage.querySelector('.works-frame'):route.querySelector('img')||route;
   const rect=source.getBoundingClientRect();
   if(rect.width<8||rect.height<8||rect.bottom<0||rect.top>innerHeight)return null;
+  if(stage)wallReturn={slug,y:scrollY,path:base()};
   return {title:project.title,src:project.image,rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height}};
 }
-async function navigate(url,{push=true,animate=true,label='',restore=null,from=null}={}) {
+// Leaving a case for the home page: the picture folds back into its tile, found once home has rendered.
+function caseTarget(slug){
+  const frame=document.querySelector('.works-stage .works-frame');
+  if(frame&&document.querySelector(`.work-info.is-active a[href*="/work/${CSS.escape(slug)}/"]`))return frame.getBoundingClientRect();
+  const row=document.querySelector(`[data-index-project="${CSS.escape(slug)}"]`)||document.querySelector(`.project-index a[href*="/work/${CSS.escape(slug)}/"]`)?.closest('li');
+  return row?(row.querySelector('img')||row).getBoundingClientRect():null;
+}
+function caseClosing(target){
+  const slug=currentCase(),project=slug&&projects.find(item=>item.slug===slug);
+  if(!project?.image||target.pathname!==base())return null;
+  return {title:project.title,src:project.image,close:true,target:()=>caseTarget(slug)};
+}
+async function navigate(url,{push=true,animate=true,label='',restore=null,from=null,returnY=null}={}) {
   const next=new URL(url,location.origin);
   const revision=++navigationRevision;
   const action=()=>{
@@ -375,7 +388,7 @@ async function navigate(url,{push=true,animate=true,label='',restore=null,from=n
     const id=next.hash.replace('#','');
     const savedTarget=restore?.focusProject?document.querySelector(`[data-index-project="${CSS.escape(restore.focusProject)}"] .index-link`):null;
     const target=savedTarget||(id?getTarget(next.hash):document.querySelector('main'));
-    window.scrollTo({top:restore?Math.max(0,Number(restore.y)||0):id?anchorTop(id):0,behavior:'instant'});
+    window.scrollTo({top:returnY!=null?returnY:restore?Math.max(0,Number(restore.y)||0):id?anchorTop(id):0,behavior:'instant'});
     if(id==='about'){
       document.querySelector('.opening-sequence')?.setAttribute('data-phase','about');
       const about=document.getElementById('about');if(about){about.inert=false;about.setAttribute('aria-hidden','false');}
@@ -389,7 +402,7 @@ async function navigate(url,{push=true,animate=true,label='',restore=null,from=n
     target?.focus({preventScroll:true});
     checkpointView();
   };
-  if(animate&&motion)await motion.transition(label||t('navWork'),action,{kind:next.pathname===renderPath?'section':from?'case':'page',from});else action();
+  if(animate&&motion)await motion.transition(label||t('navWork'),action,{kind:next.pathname===renderPath?'section':from?.close?'close':from?'case':'page',from});else action();
 }
 function capturePosition() {
   const y=scrollY, anchors=[...document.querySelectorAll('[data-scroll-anchor]')];
@@ -524,8 +537,10 @@ document.addEventListener('click',event=>{
   if(route&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
     event.preventDefault();const target=new URL(route.href),bookmark=history.state?.catalogBookmark||catalogBookmark;
     const restore=currentCase()&&target.pathname===base()&&target.hash==='#catalog'&&bookmark?.path===base()?bookmark:null;
-    const opening=caseOrigin(route,target);
-    navigate(route.href,{label:opening?.title||route.getAttribute('aria-label')||route.querySelector('.button-label>span:not([aria-hidden])')?.textContent||route.textContent.trim().slice(0,40),restore,from:opening});return;
+    const opening=caseOrigin(route,target),closing=opening?null:caseClosing(target);
+    // A case opened from the gallery returns to the gallery, standing on that project.
+    const toWall=closing&&wallReturn?.slug===currentCase()&&wallReturn.path===base()&&['#catalog','#showcase'].includes(target.hash);
+    navigate(toWall?navURL('showcase'):route.href,{label:opening?.title||closing?.title||route.getAttribute('aria-label')||route.querySelector('.button-label>span:not([aria-hidden])')?.textContent||route.textContent.trim().slice(0,40),restore:toWall?null:restore,from:opening||closing,returnY:toWall?wallReturn.y:null});return;
   }
   const locale=event.target.closest('[data-lang]');if(locale){changeLanguage(locale.dataset.lang);return;}
   const contact=event.target.closest('[data-contact]');if(contact){contactMode=contact.dataset.contact;document.querySelectorAll('[data-contact-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.contactMode===contactMode)));openOverlay('contact-dialog');return;}
