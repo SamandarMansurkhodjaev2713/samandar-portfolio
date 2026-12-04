@@ -129,5 +129,49 @@
     "type": "actual live browser viewport screenshot, encoded as WebP; no compositing",
     "original_capture": "samandar-portfolio/dist/assets/projects/klawis-hero-20261030.jpg",
     "captured_date": "2026-10-30"
+  },
+  {
+    "name": "tayvero",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/tayvero.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 90998,
+    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+  },
+  {
+    "name": "smilemax",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/smilemax.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 89330,
+    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+  },
+  {
+    "name": "forge",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/forge.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 83382,
+    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+  },
+  {
+    "name": "belfproctor",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/belfproctor.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 87614,
+    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
   }
 ]
