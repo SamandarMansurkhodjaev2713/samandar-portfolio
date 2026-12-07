@@ -138,8 +138,8 @@
       1600,
       1000
     ],
-    "bytes": 90998,
-    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+    "bytes": 76156,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
   },
   {
     "name": "smilemax",
@@ -149,8 +149,8 @@
       1600,
       1000
     ],
-    "bytes": 89330,
-    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+    "bytes": 61210,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
   },
   {
     "name": "forge",
@@ -160,8 +160,8 @@
       1600,
       1000
     ],
-    "bytes": 83382,
-    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+    "bytes": 81288,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
   },
   {
     "name": "belfproctor",
@@ -171,7 +171,260 @@
       1600,
       1000
     ],
-    "bytes": 87614,
-    "type": "generated system illustration (no public screenshots), drawn from the project's documented architecture"
+    "bytes": 67854,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "laplacefx",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/laplacefx.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 63140,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "growthops",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/growthops.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 64008,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "softly",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/softly.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 84054,
+    "type": "designed cover composed with screenshots of the live project site; surrounding cards are illustrative"
+  },
+  {
+    "name": "meetingflow",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/meetingflow.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 92290,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "task-manager",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/task-manager.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 75828,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "telegram-sheets",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/telegram-sheets.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 77768,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "marketbot",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/marketbot.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 78476,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "vacation-agent",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/vacation-agent.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 82798,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "b24-agent",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/b24-agent.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 80486,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "birthday-agent",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/birthday-agent.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 77968,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "ttyl",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/ttyl.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 73636,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "chat",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/chat.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 87646,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "wedding-invitations",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/wedding-invitations.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 88566,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "ai-classroom",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/ai-classroom.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 82452,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "car-superapp",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/car-superapp.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 84886,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "med-exe",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/med-exe.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 61094,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "sentinel",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/sentinel.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 92966,
+    "type": "designed cover composed with screenshots of the live project site; surrounding cards are illustrative"
+  },
+  {
+    "name": "cardioguard",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/cardioguard.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 78358,
+    "type": "designed cover composed with screenshots of the live project site; surrounding cards are illustrative"
+  },
+  {
+    "name": "vamos",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/vamos.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 89314,
+    "type": "designed cover composed with screenshots of the live project site; surrounding cards are illustrative"
+  },
+  {
+    "name": "bioflux",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/bioflux.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 84036,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "izatullo",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/izatullo.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 80940,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "vfs-automation",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/vfs-automation.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 91446,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
+  },
+  {
+    "name": "gesture-mouse",
+    "source_url": null,
+    "path": "samandar-portfolio/dist/assets/projects/gesture-mouse.webp",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 68870,
+    "type": "designed product cover; the interface and data shown are illustrative, not a screenshot"
   }
 ]
