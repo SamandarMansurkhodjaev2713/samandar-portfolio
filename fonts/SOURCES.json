@@ -162,5 +162,40 @@
         "max": 900.0
       }
     ]
+  },
+  {
+    "file": "brygada1918-500i-cyrillic.woff2",
+    "source": "https://fonts.gstatic.com/s/brygada1918/v27/pe06MI6eKpdGqlF5LANrM--qAeRhe6D4yip43qfcIxwsvLuzs78KL-V8uJs.woff2",
+    "bytes": 8912,
+    "sha256": "cb71124613bcad3308ec96a79005ea944cf2efd7a5236fa514cf5c5f5f92aee2",
+    "axes": []
+  },
+  {
+    "file": "brygada1918-500i-latin-ext.woff2",
+    "source": "https://fonts.gstatic.com/s/brygada1918/v27/pe06MI6eKpdGqlF5LANrM--qAeRhe6D4yip43qfcIxwstruzs78KL-V8uJs.woff2",
+    "bytes": 19848,
+    "sha256": "88218d9e06263b74723f01722e1bb93bcfee863cad54e6f153185e3c8b36c9f3",
+    "axes": []
+  },
+  {
+    "file": "brygada1918-500i-latin.woff2",
+    "source": "https://fonts.gstatic.com/s/brygada1918/v27/pe06MI6eKpdGqlF5LANrM--qAeRhe6D4yip43qfcIxwsuLuzs78KL-V8.woff2",
+    "bytes": 14716,
+    "sha256": "92db928d56402f68a5577145b278efc46d3d4337d41137f5cac73186228bc022",
+    "axes": []
+  },
+  {
+    "file": "samandar-cut.woff2",
+    "source": "Original lettering, review/redesign/encore/ink/letters.py",
+    "sha256": "5c712f000bfd49e11e73a15d5bab7cf18c10b66f399c315f25bfae76ae7aa682",
+    "bytes": 732,
+    "axes": []
+  },
+  {
+    "file": "instrumentserif.ttf",
+    "source": "https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-2zI.ttf",
+    "bytes": 62284,
+    "sha256": "a99e3db50076202713812ed541feeb23ffeebb61db1fa6b1cf48fe590d37ef18",
+    "axes": []
   }
 ]

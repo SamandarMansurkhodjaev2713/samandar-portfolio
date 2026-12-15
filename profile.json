@@ -3,7 +3,7 @@
   "@type": "ProfilePage",
   "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#profile-page",
   "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-15",
   "inLanguage": [
     "ru",
     "en",
@@ -19,7 +19,7 @@
       "Samandar"
     ],
     "jobTitle": "Software / Product Engineer",
-    "description": "Samandar, a Software / Product Engineer from Tashkent. I build websites and full-stack products and use AI to automate routine work.",
+    "description": "I’m Samandar, a Software / Product Engineer in Tashkent. I build websites, team software and tools that automate data processing.",
     "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/",
     "email": "sam4k27@gmail.com",
     "sameAs": [
@@ -87,35 +87,40 @@
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/byro/#project",
       "name": "BYRO",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/byro/",
-      "description": "A bilingual portfolio site for BYRO, a team that produces events, scenography and cultural projects.",
+      "description": "A bilingual portfolio of events, stage design and cultural projects by BYRO.",
+      "genre": "Studio portfolio",
+      "creativeWorkStatus": "Published website",
       "keywords": "Static generator, Motion, RU / EN",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
-      "sameAs": "https://byro-cinematic-review-20261103.majorquail512.chatgpt.site/",
-      "genre": "Event production website",
-      "citation": "https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io"
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/",
+      "abstract": "BYRO owns the photography, video and project names."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button/#project",
       "name": "BUTTON",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button/",
-      "description": "A marketing agency website built around a tactile button.",
+      "description": "Button’s agency website introduces its marketing services, strategy and selected work.",
+      "genre": "Agency website",
+      "creativeWorkStatus": "Published website",
       "keywords": "Frontend, Motion, RU / EN",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/button-agency",
-      "sameAs": "https://samandarmansurkhodjaev2713.github.io/button-agency/en/",
-      "genre": "Agency website"
+      "sameAs": "https://button-marketing-agency.uz/ru/",
+      "abstract": "I kept the original button on the cover. The page image shows the updated website."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/stones/#project",
       "name": "STONES",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/stones/",
-      "description": "A journey through geological time, with scrolling as a descent.",
+      "description": "A geological expedition site where scrolling reveals successive layers of rock.",
+      "genre": "Expedition website",
       "creativeWorkStatus": "Independent concept",
       "keywords": "React, TypeScript, Scroll storytelling",
       "contributor": {
@@ -123,309 +128,324 @@
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/stones",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/stones/",
-      "abstract": "A portfolio concept for a fictional geological expedition brand.",
-      "genre": "Independent concept"
+      "abstract": "The expedition brand is fictional. The repository includes the reduced-motion scroll behaviour."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/darcha/#project",
       "name": "Darcha",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/darcha/",
-      "description": "The site brings the courtyard, kitchen and everyday life of ICHKARI into one digital space.",
-      "keywords": "Art direction, Frontend, Motion",
+      "description": "Darcha introduces the courtyard and kitchen at ICHKARI and helps guests plan a visit.",
+      "genre": "Café website",
+      "creativeWorkStatus": "Published website",
+      "keywords": "RU / UZ / EN, Frontend, Motion",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
-      "sameAs": "https://darcha-inner-courtyard.majorquail512.chatgpt.site/",
-      "genre": "Place-led website"
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/darcha",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/darcha/",
+      "abstract": "The site is available in Russian, Uzbek and English."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/baburism/#project",
       "name": "Baburism",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/baburism/",
-      "description": "Babur Ismailov’s paintings shape the composition and movement of the website.",
-      "keywords": "Art direction, Frontend, Image exploration",
+      "description": "A website for Babur Ismailov’s art space with a painting catalogue and the artist’s story.",
+      "genre": "Art gallery and catalogue",
+      "creativeWorkStatus": "Published website",
+      "keywords": "RU / UZ / EN, React, TypeScript",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
-      "sameAs": "https://baburism-art-space.majorquail512.chatgpt.site/ru",
-      "genre": "Art-space website"
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/baburism-site",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/baburism-site/",
+      "abstract": "GitHub hosts the static site. The full project includes a CMS for translations, drafts and publishing. Babur Ismailov retains the rights to the paintings."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/klawis/#project",
       "name": "Klawis",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/klawis/",
-      "description": "A legal navigator that links a user’s question to legal sources and suggests the next step.",
+      "description": "A legal navigator that connects questions to legislation and suggests a next step.",
+      "genre": "Legal navigator",
+      "creativeWorkStatus": "Published service",
       "keywords": "Next.js, FastAPI, RAG",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/Klawis-PAA",
-      "sameAs": "https://klawis.uz",
-      "abstract": "The service provides legal information and does not replace legal advice.",
-      "genre": "Legal AI"
+      "sameAs": "https://leg-ai-mu.vercel.app",
+      "abstract": "The service provides legal information. Consult a qualified professional for legal advice."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/meetingflow/#project",
       "name": "MeetingFlow",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/meetingflow/",
-      "description": "From scheduling in Telegram to a transcript and report for the team.",
+      "description": "An employee books a meeting in Telegram. The group gets a report after the call in Russian or Uzbek.",
+      "genre": "Meeting automation",
+      "creativeWorkStatus": "In production",
       "keywords": "Telegram, Google Workspace, Cloudflare Workers",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/meetingflow.md",
-      "abstract": "Source code and operational data are private. An architecture case study is public.",
-      "genre": "Private automation"
+      "abstract": "Meeting recordings and messages are private. My write-up covers delivery and provider limits."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/smilemax/#project",
       "name": "SmileMax",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/smilemax/",
-      "description": "Dental 3D models are reviewed right in the browser, with roles, edits and revisions.",
-      "creativeWorkStatus": "Engineering beta",
+      "description": "Dentists, technicians and patients review tooth shapes together on a 3D model in the browser.",
+      "genre": "3D model review",
+      "creativeWorkStatus": "Private beta",
       "keywords": "Three.js, React, NestJS",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md",
-      "abstract": "Also documented as DentForma. A private engineering beta; clinical readiness and medical certification are not claimed.",
-      "genre": "Engineering beta"
+      "abstract": "The technical name is DentForma. The beta is ready for a pilot. Clinical readiness and certification are unconfirmed."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/ttyl/#project",
       "name": "TTYL",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/ttyl/",
-      "description": "Projects, tasks, chat and files inside a team’s own infrastructure.",
+      "description": "A workspace for projects, chats and files hosted on the team’s own infrastructure.",
+      "genre": "Team workspace",
+      "creativeWorkStatus": "Private commercial project",
       "keywords": "NestJS, Next.js, Realtime",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/ttyl-platform.md",
-      "abstract": "A private project. The case presents architecture, not the team’s operational data.",
-      "genre": "Private platform"
+      "abstract": "My write-up covers the modules and release checks. The code and team data are private."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/chat/#project",
       "name": "ChAT",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/chat/",
-      "description": "A messenger that keeps its send queue when the connection drops.",
-      "creativeWorkStatus": "Mobile prototype",
+      "description": "A messenger that keeps outgoing messages when the network drops and the app closes.",
+      "genre": "Mobile messenger",
+      "creativeWorkStatus": "Learning prototype",
       "keywords": "React Native, SQLite, Offline-first",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/ChAT-app",
-      "abstract": "An engineering learning project with no deployed production backend claimed.",
-      "genre": "Mobile prototype"
+      "abstract": "The queue code is public. Testing on physical devices is still ahead."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/echelon/#project",
       "name": "Echelon",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/echelon/",
-      "description": "A website that plays out an AI assistant’s workday and remembers a visitor’s choices.",
+      "description": "Visitors set a rule for an AI assistant and follow its effects through a working day.",
+      "genre": "AI assistant website",
+      "creativeWorkStatus": "Published website",
       "keywords": "Astro, Interaction, RU / EN / UZ",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/echelon-site-main",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/echelon-site-main/",
-      "abstract": "This case covers the website and its interactive product demonstration.",
-      "genre": "Product storytelling"
+      "abstract": "The site supports three languages. The repository includes user flow, accessibility and visual tests."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/polus/#project",
       "name": "POLUS",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/polus/",
-      "description": "A lunar mission archive that shows the rover’s reconstruction, camera choreography and an exploded view.",
-      "creativeWorkStatus": "3D concept",
+      "description": "An interactive lunar mission archive that shows a rover in motion and in an exploded view.",
+      "genre": "Interactive 3D scene",
+      "creativeWorkStatus": "Independent 3D concept",
       "keywords": "Three.js, WebGL, Camera choreography",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/3d-landing",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/3d-landing/",
-      "abstract": "An independent portfolio project. The mission and hardware are fictional.",
-      "genre": "3D concept"
+      "abstract": "I invented the mission and vehicle for this portfolio piece. The scene runs in a WebGL browser."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/task-manager/#project",
       "name": "Task Manager",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/task-manager/",
-      "description": "Tasks, assignees and reminders are managed right inside Telegram.",
+      "description": "A Telegram bot that assigns tasks and reminds people about deadlines.",
+      "genre": "Task bot",
+      "creativeWorkStatus": "Open source",
       "keywords": "Rust, Telegram, Workflow",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/Task-manager",
-      "genre": "Telegram workflow"
+      "abstract": "The repository contains Rust code, database migrations, Docker configuration and tests."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/gorilla/#project",
       "name": "Five Signals",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/gorilla/",
-      "description": "Each of the five Gorilla Energy products gets its own visual world.",
+      "description": "An interactive showcase of five Gorilla Energy flavours.",
+      "genre": "Interactive showcase",
       "creativeWorkStatus": "Independent concept",
-      "keywords": "Astro, Motion systems, Product worlds",
+      "keywords": "Astro, Motion, Interaction",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/",
-      "abstract": "An independent portfolio study, not commissioned by Gorilla Energy or an official brand website.",
-      "genre": "Independent concept"
+      "abstract": "An independent portfolio piece. Gorilla Energy neither commissioned nor published it as an official website."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/tayvero/#project",
       "name": "Tayvero",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/tayvero/",
-      "description": "A CRM where AI workflows draw on shared context, act through approvals and keep a history.",
-      "creativeWorkStatus": "In development",
+      "description": "A CRM where AI uses deal history, requests approval and records the result.",
+      "genre": "AI-assisted CRM",
+      "creativeWorkStatus": "Open source, in development",
       "keywords": "CRM, TypeScript, Agent workflows",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/tayvero",
-      "abstract": "In active development. Whole-product production readiness is not claimed.",
-      "genre": "In development"
+      "abstract": "Development is ongoing. I documented the architecture and current limitations in the public repository."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/sentinel/#project",
       "name": "Sentinel Edge",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/sentinel/",
-      "description": "From sensors and firmware to telemetry in the browser.",
-      "creativeWorkStatus": "Embedded prototype",
+      "description": "A browser dashboard for sensor readings that keeps processing local.",
+      "genre": "Browser telemetry",
+      "creativeWorkStatus": "Hardware prototype",
       "keywords": "C++, Node.js, React",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/",
-      "abstract": "The public demo shows the dashboard. Live telemetry requires a local device and serial bridge.",
-      "genre": "Embedded prototype"
+      "abstract": "Live data requires a local device and a serial bridge. The online demo shows the dashboard."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/softly/#project",
       "name": "Softly / CoupleOS",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/softly/",
-      "description": "A private space where a couple answers questions, keeps up shared habits and saves memories.",
+      "description": "A private space for couples to share daily questions, rituals and memories.",
+      "genre": "Couples app",
+      "creativeWorkStatus": "My product, live",
       "keywords": "Next.js, PWA, Product design",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/coupleos.md",
       "sameAs": "https://softlylove.uz",
-      "abstract": "The site is available; source code is private. CoupleOS and SoftlyApp belong to the same product line.",
-      "genre": "Founder-led product"
+      "abstract": "The site is live. A static copy of the landing page is public and the application code is private."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/wedding-invitations/#project",
       "name": "Wedding Invitations",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/wedding-invitations/",
-      "description": "A wedding-website service for Uzbekistan with an editor, guest list, private publishing and RSVP.",
-      "creativeWorkStatus": "Product in development",
+      "description": "Couples build a wedding site together, invite guests and collect replies.",
+      "genre": "Invitation platform",
+      "creativeWorkStatus": "In development",
       "keywords": "TypeScript, PostgreSQL, RU / UZ",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/wedding-invitations-uz.md",
-      "abstract": "The local demonstration is separate from unverified external payments, delivery and wildcard domains.",
-      "genre": "Product in development"
+      "abstract": "Payments, message delivery and domain setup still need live verification."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/telegram-sheets/#project",
       "name": "Telegram × Sheets",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/telegram-sheets/",
-      "description": "Task management in Telegram with Google Sheets as persistent storage.",
+      "description": "Staff create tasks by voice or text in Telegram and the bot tracks them in Google Sheets.",
+      "genre": "Task tracking in Telegram",
+      "creativeWorkStatus": "Local release candidate",
       "keywords": "Apps Script, Google Sheets, Telegram",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/telegram-google-sheets-task-bot.md",
-      "abstract": "A local release candidate. Live Apps Script, Telegram and voice-provider acceptance remains open in the public case.",
-      "genre": "Release candidate"
+      "abstract": "Local tests cover failures and repeated taps. Live acceptance is still pending."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/growthops/#project",
       "name": "GrowthOps AI",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/growthops/",
-      "description": "A family of practical automations for booking, support, sales and operational control.",
+      "description": "A collection of automations for bookings, support, sales and reporting.",
+      "genre": "Automation catalogue",
+      "creativeWorkStatus": "Public catalogue",
       "keywords": "Business workflows, AI, PostgreSQL",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/growthops-ai",
-      "abstract": "This is one solution collection. The public repository contains a catalogue; product source code is private.",
-      "genre": "Solution catalogue"
+      "abstract": "The catalogue documents 31 implemented solutions out of 50 planned. The code is private."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/ai-classroom/#project",
       "name": "AI Classroom",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/ai-classroom/",
-      "description": "Classroom analytics with a source for each conclusion and human review.",
-      "creativeWorkStatus": "Engineering foundation",
+      "description": "The system links AI observations about a lesson to recording segments for human review.",
+      "genre": "Classroom analytics",
+      "creativeWorkStatus": "Private development",
       "keywords": "FastAPI, Python workers, React",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/ai-classroom.md",
-      "abstract": "A private engineering foundation; institutional deployment and model effectiveness are not claimed.",
-      "genre": "Engineering foundation"
+      "abstract": "Media processing is local. Classroom adoption and model accuracy remain unverified."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/car-superapp/#project",
       "name": "CarSuperApp",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/car-superapp/",
-      "description": "A platform where a service centre manages customers, vehicles, work orders and branches.",
-      "creativeWorkStatus": "Platform in development",
+      "description": "A platform for workshops in Uzbekistan to manage customers, vehicles, schedules and work orders.",
+      "genre": "Auto service platform",
+      "creativeWorkStatus": "In development",
       "keywords": "PWA, NestJS, PostgreSQL",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/carsuperapp.md",
-      "abstract": "The public case describes an implemented foundation stage, not a fully launched SaaS.",
-      "genre": "Platform in development"
+      "abstract": "The backend foundation and access rules are in place. A full launch is still ahead."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/helion/#project",
       "name": "Helion",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/helion/",
-      "description": "Space tourism as a sequence of scroll-directed scenes.",
-      "creativeWorkStatus": "Cinematic concept",
+      "description": "Scrolling controls the camera on a fictional space travel website.",
+      "genre": "Space travel website",
+      "creativeWorkStatus": "Independent concept",
       "keywords": "React, TypeScript, Video / Canvas",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/helion",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/helion/",
-      "abstract": "An independent website for a fictional space-tourism programme.",
-      "genre": "Cinematic concept"
+      "abstract": "An interactive story for my portfolio. Both versions are in the repository."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/cardioguard/#project",
       "name": "CardioGuard",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/cardioguard/",
-      "description": "Mobile health-metric tracking with local analytics and a report for a doctor.",
+      "description": "A mobile app that stores readings on the device and prepares a report for a clinician.",
+      "genre": "Health journal",
       "creativeWorkStatus": "Academic prototype",
       "keywords": "React Native, Expo, Domain logic",
       "contributor": {
@@ -433,196 +453,357 @@
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/cardioguard",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/cardioguard/",
-      "abstract": "The demonstration calculations require clinical validation. This is not certified medical software.",
-      "genre": "Academic prototype"
+      "abstract": "The demo calculations need clinical validation. This prototype has no medical certification."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/marketbot/#project",
       "name": "Marketbot",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/marketbot/",
-      "description": "A system that ingests offers, manages subscriptions and carries commercial events through to user notifications.",
+      "description": "The platform collects store offers and sends Telegram alerts to subscribers.",
+      "genre": "Offer notifications",
+      "creativeWorkStatus": "Private commercial project",
       "keywords": "Python, RabbitMQ, Telegram",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/marketbot.md",
-      "abstract": "Source code and commercial data are private; an architecture case is public.",
-      "genre": "Private system"
+      "abstract": "The public case describes the services. Business data and source code are private."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/izatullo/#project",
-      "name": "IZATULO / BEL ALMA",
+      "name": "Izzatullo Kamoli / BEL ALMA",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/izatullo/",
-      "description": "A coal supplier’s catalogue where buyers compare grades by specification and get in touch on Telegram.",
+      "description": "Buyers compare BEL ALMA coal grades and contact a dealer in Telegram.",
+      "genre": "Supplier catalogue",
+      "creativeWorkStatus": "Commercial website",
       "keywords": "HTML / CSS / JS, SEO, RU / UZ / EN",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/izatulo-bel-alma.md",
-      "abstract": "The live website URL needs rechecking; the architecture description is available.",
-      "genre": "B2B website"
+      "abstract": "The public case describes the catalogue and mobile navigation."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/forge/#project",
       "name": "Forge / Learning OS",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/forge/",
-      "description": "A platform where people learn through project missions, pass checks and collect artifacts into a portfolio.",
-      "creativeWorkStatus": "Learning platform in development",
+      "description": "Learners complete projects, review their work and assemble a portfolio.",
+      "genre": "Learning platform",
+      "creativeWorkStatus": "In development",
       "keywords": "Next.js, Prisma, Product architecture",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/forge-learning-os.md",
-      "abstract": "Private active development. Public production and complete automated assessment are not claimed.",
-      "genre": "Learning platform in development"
+      "abstract": "Development is ongoing. Recovery tests for longer tasks and AI evaluation are still ahead."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/belfproctor/#project",
       "name": "BelfProctor",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/belfproctor/",
-      "description": "A Windows agent sends telemetry for ingestion, and a reviewer works through events in a dedicated workspace.",
+      "description": "A Windows application sends events to a server for human review.",
+      "genre": "Event review system",
+      "creativeWorkStatus": "Private commercial project",
       "keywords": "C#, Node.js, React",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/belfproctor.md",
-      "abstract": "An architecture description is public; real events and participant data are not exposed.",
-      "genre": "Private desktop system"
+      "abstract": "The write-up excludes personal data and actual review events."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/laplacefx/#project",
       "name": "LaplaceFX",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/laplacefx/",
-      "description": "A prototype for researching trading hypotheses, with risk controls and observable demo logic.",
-      "creativeWorkStatus": "Research prototype",
+      "description": "A research bot traces simulated trading decisions back to their underlying data.",
+      "genre": "Market research",
+      "creativeWorkStatus": "Demo account research",
       "keywords": "Python, Time-series data, Observability",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/laplacefx.md",
-      "abstract": "Research on a demo account. No return or signal-accuracy claim is made.",
-      "genre": "Research prototype"
+      "abstract": "Results apply to the simulation only. I offer no investment advice or promise of returns."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/bioflux/#project",
       "name": "BioFlux Observer",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/bioflux/",
-      "description": "A biogas-plant operator dashboard that shows process state, alarms and data quality.",
-      "creativeWorkStatus": "Dashboard prototype",
+      "description": "A biogas plant dashboard shows process status, alerts and signal quality.",
+      "genre": "Operator dashboard",
+      "creativeWorkStatus": "Public prototype",
       "keywords": "React, TypeScript, Telemetry UX",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/bioflux-observer",
-      "abstract": "A read-only prototype using scenario data. Industrial deployment is not claimed.",
-      "genre": "Dashboard prototype"
+      "abstract": "The read-only dashboard uses simulated data with no connection to equipment."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vfs-automation/#project",
       "name": "VFS Workflow",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vfs-automation/",
-      "description": "A controlled browser workflow with Telegram status and failure diagnostics.",
+      "description": "The system tells an operator in Telegram which step a browser process stopped at.",
+      "genre": "Browser automation",
+      "creativeWorkStatus": "Archived project",
       "keywords": "Python, Playwright, Diagnostics",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/vfs-killer-main.md",
-      "abstract": "The case describes prior work. The older registry marks retained source as incomplete; no active service is claimed.",
-      "genre": "Archived private case"
+      "abstract": "An archived write-up. Only part of the source survives and no running service is shown."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/med-exe/#project",
       "name": "med-exe",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/med-exe/",
-      "description": "A local Windows application for research calculations and reports.",
-      "creativeWorkStatus": "Desktop prototype",
+      "description": "A Windows app for offline research calculations and reports.",
+      "genre": "Calculation software",
+      "creativeWorkStatus": "Private prototype",
       "keywords": "Rust, Tauri, SQLite",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/med-exe.md",
-      "abstract": "A private research prototype. Clinical certification is not claimed.",
-      "genre": "Desktop prototype"
+      "abstract": "The architecture is documented publicly. Clinical certification is unconfirmed."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vacation-agent/#project",
       "name": "Vacation Agent",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vacation-agent/",
-      "description": "A system that tracks leave schedules and employee records, works with Excel and prepares HR documents.",
+      "description": "An internal bot that manages leave schedules and prepares HR documents.",
+      "genre": "Leave management",
+      "creativeWorkStatus": "In operation",
       "keywords": "Python, PostgreSQL, Telegram",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/vacation-agent.md",
-      "abstract": "The architecture case is public; employee data and source code are private.",
-      "genre": "Private HR automation"
+      "abstract": "The company uses the bot internally. Employee data is private."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/b24-agent/#project",
       "name": "B24 Sales Analyst",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/b24-agent/",
-      "description": "Periodic Bitrix24 sales reports with the source behind each metric.",
+      "description": "The service compiles weekly and monthly sales reports from Bitrix24.",
+      "genre": "Sales reports",
+      "creativeWorkStatus": "Private integration",
       "keywords": "Bitrix24, Python, Reporting",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/b24agent.md",
-      "abstract": "Operational CRM data and keys are private; the approach is documented publicly.",
-      "genre": "Private integration"
+      "abstract": "The public case describes the calculation rules. CRM records stay within the company."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/birthday-agent/#project",
       "name": "Birthday Agent",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/birthday-agent/",
-      "description": "Company greetings with date, publication and personal-data controls.",
+      "description": "A bot posts birthday greetings to the company Telegram channel on the right day.",
+      "genre": "Company bot",
+      "creativeWorkStatus": "In operation",
       "keywords": "Python, Scheduler, Telegram",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/birthday-agent.md",
-      "abstract": "A private project. The public case documents the process without exposing employee lists.",
-      "genre": "Private company bot"
+      "abstract": "Staff records stay private. Tests cover dates, duplicates and personal data."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vamos/#project",
       "name": "¡Vamos!",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/vamos/",
-      "description": "A web app where beginners practise listening, understanding, recalling and responding in conversational Spanish.",
+      "description": "Beginners practise conversational Spanish by listening, recalling phrases and replying aloud.",
+      "genre": "Conversational Spanish",
+      "creativeWorkStatus": "Published app",
       "keywords": "JavaScript, Local-first, Audio UX",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/vamos-spanish",
       "sameAs": "https://samandarmansurkhodjaev2713.github.io/vamos-spanish/",
-      "abstract": "No account-based cloud sync. The product’s educational effectiveness has not been separately studied.",
-      "genre": "Learning web product"
+      "abstract": "There is no cloud sync. I have not independently measured learning outcomes."
     },
     {
       "@type": "CreativeWork",
       "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/gesture-mouse/#project",
       "name": "Gesture Mouse",
       "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/gesture-mouse/",
-      "description": "Camera-tracked hand gestures become cursor movement and operating-system actions.",
-      "creativeWorkStatus": "Computer-vision prototype",
+      "description": "The camera tracks a hand and the software turns gestures into mouse commands.",
+      "genre": "Gesture controls",
+      "creativeWorkStatus": "Research prototype",
       "keywords": "Python, OpenCV, MediaPipe",
       "contributor": {
         "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
       },
       "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/lazy-coding.md",
-      "abstract": "A research prototype; it is not presented as a finished accessibility application.",
-      "genre": "Computer-vision prototype"
+      "abstract": "A prototype for studying real-time interaction. Everyday use has not been validated."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/groundzero/#project",
+      "name": "GroundZero",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/groundzero/",
+      "description": "Teams in Tashkent can compare workspaces at Kitob Olami, Minor and Sharq and contact a manager.",
+      "genre": "Workspace rental",
+      "creativeWorkStatus": "Published website",
+      "keywords": "RU / UZ, Cloudflare Workers, Telegram",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/ground-zero-teams",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/",
+      "abstract": "Photos, branding and branch details come from GroundZero’s website. Delivery requires a configured handler."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/tayyor-obed/#project",
+      "name": "Tayyor Obed",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/tayyor-obed/",
+      "description": "A corporate lunch site with portion contents, pricing and office delivery terms.",
+      "genre": "Lunch delivery website",
+      "creativeWorkStatus": "Published website",
+      "keywords": "RU / UZ, D1, Telegram",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/tayyor-obed",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/tayyor-obed/",
+      "abstract": "The GitHub Pages version is public. Sending enquiries requires a configured handler."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button-erp/#project",
+      "name": "Button ERP",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button-erp/",
+      "description": "Button’s internal agency system connects tasks, content, clients, staff and finance.",
+      "genre": "Agency management software",
+      "creativeWorkStatus": "In daily use",
+      "keywords": "Next.js, TypeScript, PostgreSQL",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md",
+      "abstract": "The team uses the system daily. The public write-up describes its structure without agency records."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/superlofi/#project",
+      "name": "Super LoFi Cam",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/superlofi/",
+      "description": "A camera for iOS and Android that lets you change the look of a photo after taking it.",
+      "genre": "Mobile camera",
+      "creativeWorkStatus": "In development",
+      "keywords": "Kotlin Multiplatform, SwiftUI, Metal, OpenGL ES",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/superlofi-cam.md",
+      "abstract": "The project covers 220 virtual cameras in 12 collections. The public case shows design concepts for the native screens."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/dentorvi/#project",
+      "name": "DENTORVI Studio",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/dentorvi/",
+      "description": "The next generation of SmileMax adds review rounds and a dedicated patient presentation of the 3D model.",
+      "genre": "3D review studio",
+      "creativeWorkStatus": "Private preview",
+      "keywords": "React, Three.js, NestJS",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentorvi.md",
+      "abstract": "A preview for agreeing on appearance. It is not a diagnostic tool and is not ready for production."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/therio/#project",
+      "name": "Therio",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/therio/",
+      "description": "A private journal for adults with questionnaires, plans and a history of entries.",
+      "genre": "Personal journal",
+      "creativeWorkStatus": "Closed pilot",
+      "keywords": "Python, PostgreSQL, Playwright",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/therio.md",
+      "abstract": "The first pilot is for Russian-speaking adults. Therio does not diagnose conditions or replace professional care."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button-hr/#project",
+      "name": "Button HR",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/button-hr/",
+      "description": "Candidates apply to Button in Telegram while the team manages hiring in a private bot.",
+      "genre": "Recruitment bot",
+      "creativeWorkStatus": "In development",
+      "keywords": "Telegram Bot API, TypeScript, Cloudflare Workers",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-hr.md",
+      "abstract": "I’m preparing Russian and Uzbek flows for the first openings in social media and project management."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/itpu-vr/#project",
+      "name": "ITPU VR",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/itpu-vr/",
+      "description": "In a virtual campus for Meta Quest 3, visitors fix three bugs and see the results immediately.",
+      "genre": "Virtual campus",
+      "creativeWorkStatus": "University prototype",
+      "keywords": "Meta Quest 3, Unity, C#",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game",
+      "abstract": "Selected source files are public. The full scene and APK are private. The integrated build still needs testing on Quest."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/academic-english/#project",
+      "name": "Academic English",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/academic-english/",
+      "description": "Thirty English lessons for university staff who support students in their studies.",
+      "genre": "English course",
+      "creativeWorkStatus": "Published course",
+      "keywords": "RU / EN, JavaScript, Offline",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/academic-english",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/academic-english/",
+      "abstract": "The course is available in English and Russian. It does not certify language proficiency."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/itpu-ai-quiz/#project",
+      "name": "ITPU AI Quiz",
+      "url": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/en/work/itpu-ai-quiz/",
+      "description": "An IT Park University quiz with ten questions about artificial intelligence.",
+      "genre": "Online quiz",
+      "creativeWorkStatus": "Published quiz",
+      "keywords": "Frontend, Google Sheets",
+      "contributor": {
+        "@id": "https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/#samandar"
+      },
+      "citation": "https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz",
+      "sameAs": "https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/",
+      "abstract": "The repository contains the frontend only. Guest participation is disabled."
     }
   ]
 }
