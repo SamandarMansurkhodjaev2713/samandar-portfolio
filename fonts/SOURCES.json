@@ -197,5 +197,77 @@
     "bytes": 62284,
     "sha256": "a99e3db50076202713812ed541feeb23ffeebb61db1fa6b1cf48fe590d37ef18",
     "axes": []
+  },
+  {
+    "file": "wix-madefor-display-cyrillic-ext-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/wix-madefor-display@5.3.1/files/wix-madefor-display-cyrillic-ext-wght-normal.woff2",
+    "bytes": 1984,
+    "sha256": "b7aed7eef5005041966bc7811e5be46a647536cb68e36a14dc1ccd5e3fa2660e",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "wix-madefor-display-cyrillic-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/wix-madefor-display@5.3.1/files/wix-madefor-display-cyrillic-wght-normal.woff2",
+    "bytes": 13816,
+    "sha256": "34c9d48261f9e10a150d240bc0c81c3dfb4838795e59d6b66e34eb78471605ed",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "wix-madefor-display-latin-ext-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/wix-madefor-display@5.3.1/files/wix-madefor-display-latin-ext-wght-normal.woff2",
+    "bytes": 12464,
+    "sha256": "910481ea54d71c83e72ccb179e116ee47063ce6a92022444e9dd1cd2d66dca03",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "wix-madefor-display-latin-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/wix-madefor-display@5.3.1/files/wix-madefor-display-latin-wght-normal.woff2",
+    "bytes": 20168,
+    "sha256": "19bf2f2f1eaa10b2a047a8a1e624a1e12008ab5e3c50ad199ac968f8324f5f4d",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "sofia-sans-extra-condensed-cyrillic-ext-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/sofia-sans-extra-condensed@5.3.1/files/sofia-sans-extra-condensed-cyrillic-ext-wght-normal.woff2",
+    "bytes": 3428,
+    "sha256": "8e5f16c10a7b80114f74b8e045408b2fa1d5251d84ada8763e755120813d3cf2",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "sofia-sans-extra-condensed-cyrillic-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/sofia-sans-extra-condensed@5.3.1/files/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2",
+    "bytes": 25256,
+    "sha256": "6cbc13afafcec9abf6fb6678a0e3cadfff5bbb80ee69252a9d730f67e12b195e",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "sofia-sans-extra-condensed-latin-ext-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/sofia-sans-extra-condensed@5.3.1/files/sofia-sans-extra-condensed-latin-ext-wght-normal.woff2",
+    "bytes": 18128,
+    "sha256": "214427a97a15fe8ea93e242cc66596e645b58742ebbefc3ffeb381b2550f26b2",
+    "axes": [
+      "wght"
+    ]
+  },
+  {
+    "file": "sofia-sans-extra-condensed-latin-wght-normal.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/sofia-sans-extra-condensed@5.3.1/files/sofia-sans-extra-condensed-latin-wght-normal.woff2",
+    "bytes": 40520,
+    "sha256": "4c0443d7e9bc0849364b498e8a0acbbafbfd21e69c504b145540df43c3828596",
+    "axes": [
+      "wght"
+    ]
   }
 ]

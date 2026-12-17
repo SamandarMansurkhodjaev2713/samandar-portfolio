@@ -1,1 +1,25 @@
-.chronograph{position:absolute;inset:0 auto auto 0;pointer-events:none;z-index:-1}#approach>.chronograph{z-index:0}#approach :is(.sequence,.tally){position:relative;z-index:1}@media(prefers-reduced-motion:no-preference){#about:has(.chronograph){padding-bottom:calc(clamp(70px,8vw,165px) + 11svh)}#approach:has(.chronograph){padding-top:calc(clamp(70px,8vw,165px) + 11svh)}}#approach:has(.chronograph) .sequence .wave i{animation:none}
+.chronograph {
+  position: absolute;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+  z-index: -1;
+}
+#approach > .chronograph {
+  z-index: 0;
+}
+#approach :is(.sequence, .tally) {
+  position: relative;
+  z-index: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #about:has(.chronograph) {
+    padding-bottom: calc(clamp(70px, 8vw, 165px) + 11svh);
+  }
+  #approach:has(.chronograph) {
+    padding-top: calc(clamp(70px, 8vw, 165px) + 11svh);
+  }
+}
+
+#approach:has(.chronograph) .sequence .wave i {
+  animation: none;
+}
